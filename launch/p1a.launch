@@ -1,0 +1,7 @@
+<launch>
+  <!-- Start turtlesim -->
+  <node pkg="turtlesim" type="turtlesim_node" name="turtlesim" output="screen" />
+
+  <!-- Run your initials script -->
+  <node pkg="p1_tjurado1" type="draw_initials.py" name="draw_initials" output="screen" />
+</launch>

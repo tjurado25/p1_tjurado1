@@ -1,0 +1,7 @@
+<launch>
+  <!-- Start turtlesim -->
+  <node pkg="turtlesim" type="turtlesim_node" name="turtlesim" output="screen" />
+
+  <!-- Part B node -->
+  <node pkg="p1_tjurado1" type="turtle_hunter_runner.py" name="hunter_runner" output="screen" />
+</launch>
